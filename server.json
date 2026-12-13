@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.banyam/banyam",
+  "title": "Banyam",
+  "description": "Build, preview and edit responsive landing page drafts in Banyam with Claude.",
+  "version": "0.1.0",
+  "websiteUrl": "https://banyam.com/ai",
+  "repository": { "url": "https://github.com/alex-willow/banyam-mcp", "source": "github" },
+  "icons": [{ "src": "https://banyam.com/favicon.png", "mimeType": "image/png", "sizes": ["192x192"] }],
+  "remotes": [{ "type": "streamable-http", "url": "https://banyam.com/api/mcp" }]
+}
